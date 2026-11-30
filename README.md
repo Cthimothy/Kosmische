@@ -1,5 +1,7 @@
 # KOSMISCHE
 
+![Kosmische screenshot](docs/screenshot.png)
+
 A Berlin School synthesizer with a 16-step sequencer, in the spirit of the mid-70s
 sequenced electronic music of Tangerine Dream and Klaus Schulze.
 VST3, CLAP and standalone, for Windows 11.
