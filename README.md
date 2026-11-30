@@ -48,4 +48,6 @@ Tests: `KosmischeRender` renders every preset to WAV and snapshots the UI;
 
 ## License
 
-Uses JUCE (AGPL v3 / commercial) and clap-juce-extensions (MIT). For personal use and open-source sharing.
+Kosmische is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License, version 3 (see [LICENSE](LICENSE)). It comes with no warranty.
+
+Copyright (C) 2026 Cthimothy. It uses JUCE (AGPL v3) and clap-juce-extensions (MIT).
